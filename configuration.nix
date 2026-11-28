@@ -91,10 +91,6 @@
     gnumake
     gdb
     swappy
-    python3
-    marksman
-    inputs.zen-browser.packages."${pkgs.system}".default
-    cargo
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
