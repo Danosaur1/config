@@ -91,6 +91,7 @@
     gnumake
     gdb
     swappy
+    python3
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
